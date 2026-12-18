@@ -66,10 +66,10 @@
     ],
     "DalamudApiLevel": 15,
     "AcceptsFeedback": true,
-    "IconUrl": "https://raw.githubusercontent.com/destesasinsh/HiAuRo/master/HiAuRo/Resources/HiAuRoIcon.png",
+    "IconUrl": "https://raw.githubusercontent.com/destesasinsh/DalamudPlugins/main/icons/HiAuRo.png",
     "DownloadLinkInstall": "https://github.com/destesasinsh/DalamudPlugins/releases/download/HiAuRo-v0.2.39.0/latest.zip",
     "DownloadLinkUpdate": "https://github.com/destesasinsh/DalamudPlugins/releases/download/HiAuRo-v0.2.39.0/latest.zip",
-    "LastUpdate": 1797614552,
+    "LastUpdate": 1797614855,
     "IsHide": "False",
     "IsTestingExclusive": "False"
   },
